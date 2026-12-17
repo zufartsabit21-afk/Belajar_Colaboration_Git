@@ -1,2 +1,3 @@
 # Belajar_Kolaborasi_GIT #
-zufar Tsabit -temanggung
+
+* Zufar Tsabit Amatullah - Temanggung
